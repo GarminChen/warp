@@ -1,4 +1,4 @@
-# WARP (wgcf) - private subscription, do not share
+# WARP (wgcf) - personal subscription
 proxies:
   - name: "WARP-1"
     type: wireguard
